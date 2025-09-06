@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankush Dhakare | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    /* ==== Permanent Dark Theme (no toggle) ==== */
+    :root{
+      --bg: #0b0f19;           /* page background */
+      --bg-elev: #121826;      /* elevated surfaces */
+      --card: #161e31;         /* cards */
+      --text: #e5e7eb;         /* primary text */
+      --muted: #94a3b8;        /* secondary text */
+      --accent: #8b5cf6;       /* purple */
+      --accent-2: #06b6d4;     /* cyan */
+      --header-grad: linear-gradient(135deg, #0b0f19, #1e1b4b 60%, #0ea5e9);
+      --shadow: 0 8px 20px rgba(0,0,0,.35);
+      --ring: 0 0 0 2px rgba(139,92,246,.35);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+
+    /* Header / hero */
+    header{
+      background:var(--header-grad);
+      padding: clamp(2.5rem, 5vw, 4rem) 1rem;
+      position: sticky; top:0; z-index:10;
+      box-shadow: var(--shadow);
+    }
+    .hero{max-width:1100px; margin:0 auto; display:grid; grid-template-columns: 120px 1fr; gap:1.25rem; align-items:center}
+    .profile-pic{
+      width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid rgba(255,255,255,.85); box-shadow: var(--shadow);
+      background:#0b0f19;
+    }
+    h1{margin:0; font-size:clamp(1.8rem, 3.2vw, 2.6rem); letter-spacing:.5px}
+    .tag{margin:.35rem 0 0; color:#e2e8f0; font-size:1.05rem}
+
+    /* Sections */
+    section{max-width:1100px; margin:0 auto; padding:2.25rem 1rem; opacity:0; transform:translateY(36px); transition:opacity .6s ease, transform .6s ease}
+    section.visible{opacity:1; transform:translateY(0)}
+    h2{margin:0 0 1rem; font-size:1.6rem; color:var(--accent); display:flex; align-items:center; gap:.5rem}
+    h2 i{color:var(--accent)}
+
+    /* Cards */
+    .card{background:var(--card); border:1px solid rgba(148,163,184,.15); border-radius:14px; padding:1.25rem; box-shadow: var(--shadow)}
+    .card + .card{margin-top:1rem}
+
+    /* Lists */
+    ul{list-style:none; padding:0; margin:0}
+    ul li{padding-left:1.1rem; position:relative; color:var(--text)}
+    ul li+li{margin-top:.5rem}
+    ul li:before{content:'▹'; position:absolute; left:0; color:var(--accent)}
+
+    /* Projects grid */
+    .projects-grid{display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.25rem}
+    .project-card img{width:100%; border-radius:10px; margin-bottom:.85rem; border:1px solid rgba(148,163,184,.18)}
+    .project-card h3{margin:.25rem 0 .35rem; color:#c7d2fe}
+    .project-links a{display:inline-block; margin:.25rem .5rem .25rem 0; padding:.5rem .8rem; border-radius:8px; text-decoration:none; font-size:.92rem; background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#0b0f19; font-weight:600}
+    .project-links a:hover{box-shadow: var(--ring)}
+
+    /* Contact links */
+    .contact a{color:#c7d2fe; text-decoration:none; margin-right:14px}
+    .contact a:hover{text-decoration:underline}
+
+    footer{padding:1.2rem 1rem; text-align:center; color:var(--muted); border-top:1px solid rgba(148,163,184,.18)}
+
+    /* Responsiveness */
+    @media (max-width:640px){
+      .hero{grid-template-columns: 84px 1fr}
+      .profile-pic{width:84px; height:84px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <img src="MYPHOTO.jpg" alt="Ankush Dhakare" class="profile-pic">
+      <div>
+        <h1>Ankush Dhakare</h1>
+        <p class="tag">AI & DS Engineer · Developer · Data Enthusiast</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2><i class="ri-user-3-fill"></i>About Me</h2>
+    <div class="card">
+      <p>Final-year Artificial Intelligence & Data Science Engineering student passionate about building intelligent systems, solving real-world problems using AI, and creating impactful projects. Skilled in data science, machine learning, and web application development.</p>
+    </div>
+  </section>
+
+  <section id="education" class="edu">
+  <h2><i class="ri-graduation-cap-fill"></i>Education</h2>
+  <div class="card">
+    <p><strong>B.E. – Artificial Intelligence & Data Science</strong><br>
+    Dr. D. Y. Patil Institute of Engineering, Management & Research, Pune<br>
+    CGPA: 7.72 (Pursuing, Final Year) | 2022 – 2026</p>
+  </div>
+  <div class="card">
+    <p><strong>HSC – Fergusson College, Pune</strong><br>
+    Percentage: 55.83%</p>
+  </div>
+  <div class="card">
+    <p><strong>SSC – Holy Angels English Medium School, Bhose</strong><br>
+    Percentage: 88%</p>
+  </div>
+</section>
+
+  <section id="skills" class="skills">
+  <h2><i class="ri-code-s-slash-line"></i>Technical Skills</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Programming Languages:</strong> Python, SQL, Java (Basics), JavaScript</li>
+      <li><strong>Core Concepts:</strong> OOP, DSA, DBMS, Operating Systems, Software Engineering</li>
+      <li><strong>AI/ML & CV:</strong> NumPy, Pandas, Scikit-learn, TensorFlow/Keras, OpenCV, Object Tracking, Segmentation</li>
+      <li><strong>Data Tools:</strong> Power BI, Excel, Google Sheets</li>
+      <li><strong>Web Development:</strong> Flask, HTML, CSS, JavaScript</li>
+      <li><strong>Databases:</strong> MySQL, SQLite</li>
+      <li><strong>Deployment & Tools:</strong> GitHub, VS Code, Jupyter Notebook</li>
+      <li><strong>Domain Expertise:</strong> Data Cleaning & Validation, ETL Pipelines, Data Visualization</li>
+    </ul>
+  </div>
+  
+  <h2><i class="ri-user-smile-fill"></i>Soft Skills</h2>
+  <div class="card">
+    <ul>
+      <li>Problem Solving</li>
+      <li>Team Management</li>
+      <li>Time Management</li>
+      <li>Attention to Detail</li>
+    </ul>
+  </div>
+</section>
+
+  <section id="projects" class="project">
+    <h2><i class="ri-rocket-fill"></i>Projects</h2>
+    <div class="projects-grid">
+      <div class="card project-card">
+        <img src="https://via.placeholder.com/600x320.png?text=PrintQ+Project" alt="PrintQ Project">
+        <h3>PrintQ – Smart Queue System</h3>
+        <p>Flask-based web app to manage print job queues. Features: PDF uploads, page selection, cost estimation, print job tracking, admin dashboard.</p>
+        <div class="project-links">
+          <a href="https://github.com/Ankush0140" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" target="_blank" rel="noopener">Live Demo</a>
+        </div>
+      </div>
+      <div class="card project-card">
+        <img src="https://via.placeholder.com/600x320.png?text=IFRS9+Automation" alt="IFRS9 Project">
+        <h3>IFRS9 Report Automation</h3>
+        <p>Automated monthly report generation (ECL, EAD, LGD variation) from CSV files and exported results into Excel for financial analysis.</p>
+        <div class="project-links">
+          <a href="https://github.com/Ankush0140/DataScienceIntern.git" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="card project-card">
+        <img src="https://via.placeholder.com/600x320.png?text=Challenge+Projects" alt="Challenge Projects">
+        <h3>Challenge Projects</h3>
+        <p>GitHub repos with various AI/DS challenges and solutions.</p>
+        <div class="project-links">
+          <a href="https://github.com/Ankush0140/challenge_1A" target="_blank" rel="noopener">Challenge 1A</a>
+          <a href="https://github.com/Ankush0140/challenge_1B" target="_blank" rel="noopener">Challenge 1B</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2><i class="ri-contacts-fill"></i>Contact Me</h2>
+    <div class="card">
+      <p>
+        <a href="mailto:dhakareankush52@gmail.com"><i class="ri-mail-fill"></i> Email</a>
+        <a href="https://www.linkedin.com/in/ankush-dhakare-b51633256" target="_blank" rel="noopener"><i class="ri-linkedin-box-fill"></i> LinkedIn</a>
+        <a href="https://github.com/Ankush0140" target="_blank" rel="noopener"><i class="ri-github-fill"></i> GitHub</a>
+        <span style="color:var(--muted); margin-left:6px"><i class="ri-map-pin-fill"></i> Pune, India</span>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ankush Dhakare · Built with ♥</p>
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    const sections = document.querySelectorAll('section');
+    const reveal = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', reveal);
+    reveal();
+  </script>
+</body>
+</html>
